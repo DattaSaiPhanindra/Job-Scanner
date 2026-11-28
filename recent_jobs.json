@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "id": "gh_8423010",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Portugal",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-28T14:29:23-05:00",
+    "detected_at": "2026-11-28T20:25:23.535527+00:00"
+  },
+  {
+    "id": "gh_8423009",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Spain",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8423009&gh_jid=8423009",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-28T14:29:20-05:00",
+    "detected_at": "2026-11-28T20:25:23.535527+00:00"
+  },
+  {
+    "id": "gh_8423011",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Greece",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-28T14:29:25-05:00",
+    "detected_at": "2026-11-28T20:25:23.535527+00:00"
+  },
+  {
+    "id": "gh_8423008",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Ireland",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-28T14:29:18-05:00",
+    "detected_at": "2026-11-28T20:25:23.535527+00:00"
+  },
+  {
+    "id": "gh_8274558",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "United Kingdom",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-28T14:29:16-05:00",
+    "detected_at": "2026-11-28T20:25:23.535527+00:00"
+  },
+  {
+    "id": "gh_8274523",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "United States",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-28T11:51:35-05:00",
+    "detected_at": "2026-11-28T20:25:23.535527+00:00"
+  }
+]
