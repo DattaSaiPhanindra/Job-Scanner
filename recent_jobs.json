@@ -1,13 +1,112 @@
 [
   {
-    "id": "gh_8412060",
-    "title": "Senior Software Engineer - Builder Experience - Platform Engineering Productivity",
+    "id": "gh_8417746",
+    "title": "Software Engineer, Developer and Agent Tools",
+    "company_slug": "cloudflare",
+    "company": "Cloudflare",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417746?gh_jid=8417746",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-30T05:30:45-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "gh_8429134",
+    "title": "Senior Software Engineer - Node - Search Inference - Platform",
     "company_slug": "elastic",
     "company": "Elastic",
-    "location": "United States",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060",
+    "location": "Spain",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8429134&gh_jid=8429134",
     "ats": "Greenhouse",
-    "posted_at": "2026-11-29T22:38:23-05:00",
-    "detected_at": "2026-11-30T04:22:23.303498+00:00"
+    "posted_at": "2026-11-30T05:37:20-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "gh_8429139",
+    "title": "Senior Software Engineer - Node - Search Inference - Platform",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "United Kingdom",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-30T05:37:22-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "gh_8419304",
+    "title": "Senior Software Engineer - Node - Search Inference - Platform",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Israel",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-30T05:37:18-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "gh_8412110",
+    "title": "Senior Software Engineer - Node - Search Inference - Platform",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Greece",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-30T05:37:17-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "gh_8405030",
+    "title": "Senior Staff Software Engineer",
+    "company_slug": "onetrust",
+    "company": "Onetrust",
+    "location": "Bengaluru, India",
+    "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405030",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-30T00:25:05-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "gh_8378691",
+    "title": "Software Engineer, Business Systems",
+    "company_slug": "squarespace",
+    "company": "Squarespace",
+    "location": "Dublin",
+    "url": "http://www.squarespace.com/about/careers?gh_jid=8378691",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-30T05:59:18-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "gh_6273062004",
+    "title": "Security Software Engineer, Detection & Response",
+    "company_slug": "vercel",
+    "company": "Vercel",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+    "ats": "Greenhouse",
+    "posted_at": "2026-11-30T00:07:46-05:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "lv_238047a1-f7ac-430b-a255-9ccf9d2f31ea",
+    "title": "VP, Software Engineering, Quality and Developer Experience - 11981",
+    "company_slug": "coupa",
+    "company": "Coupa",
+    "location": "San Francisco Bay Area, United States",
+    "url": "https://jobs.lever.co/coupa/238047a1-f7ac-430b-a255-9ccf9d2f31ea",
+    "ats": "Lever",
+    "posted_at": "2026-11-30T14:55:31.587000+00:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
+  },
+  {
+    "id": "ab_6feace09-9785-4f66-92e7-a310dd513cb0",
+    "title": "AI Engineer - Cybersecurity",
+    "company_slug": "cohere",
+    "company": "Cohere",
+    "location": "Prague",
+    "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0",
+    "ats": "Ashby",
+    "posted_at": "2026-11-27T17:07:44.842+00:00",
+    "detected_at": "2026-11-30T15:54:53.470013+00:00"
   }
 ]
