@@ -1,1 +1,167 @@
-[]
+[
+  {
+    "id": "gh_5316118007",
+    "title": "Senior Software Engineer, Dive-LD",
+    "company_slug": "andurilindustries",
+    "company": "Andurilindustries",
+    "location": "Quincy, Massachusetts, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5316118007?gh_jid=5316118007",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T10:04:27-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_5499347008",
+    "title": "Staff+ Software Engineer, ML Infrastructure",
+    "company_slug": "anthropic",
+    "company": "Anthropic",
+    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T01:33:22-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418953",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Norway",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418953&gh_jid=8418953",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T07:59:58-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418954",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Poland",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418954&gh_jid=8418954",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T08:00:16-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418955",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Portugal",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418955&gh_jid=8418955",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T08:00:49-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418956",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Romania",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418956&gh_jid=8418956",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T08:01:01-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418957",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Spain",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T08:01:15-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418950",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Greece",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418950&gh_jid=8418950",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T07:59:19-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418951",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Hungary",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418951&gh_jid=8418951",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T07:59:27-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8418952",
+    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Ireland",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8418952&gh_jid=8418952",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T07:59:37-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8457046",
+    "title": "Site Reliability Engineer, Platform Infrastructure",
+    "company_slug": "elastic",
+    "company": "Elastic",
+    "location": "Australia; India",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T10:21:26-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_6281744004",
+    "title": "Senior Software Engineer - Platform InfraSec | Canada | Remote",
+    "company_slug": "grafanalabs",
+    "company": "Grafanalabs",
+    "location": "Canada (Remote)",
+    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6281744004",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T09:57:54-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_6281742004",
+    "title": "Senior Software Engineer - Platform InfraSec | US | Remote",
+    "company_slug": "grafanalabs",
+    "company": "Grafanalabs",
+    "location": "United States (Remote)",
+    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6281742004",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T09:54:10-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8441027",
+    "title": "Senior Software Engineer ",
+    "company_slug": "okta",
+    "company": "Okta",
+    "location": "Bengaluru",
+    "url": "https://www.okta.com/company/careers/opportunity/8441027?gh_jid=8441027",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T11:03:52-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  },
+  {
+    "id": "gh_8446246",
+    "title": "Solutions Engineer, Auth0",
+    "company_slug": "okta",
+    "company": "Okta",
+    "location": "London, United Kingdom",
+    "url": "https://www.okta.com/company/careers/opportunity/8446246?gh_jid=8446246",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-07T11:03:52-05:00",
+    "detected_at": "2026-12-07T16:07:36.401496+00:00"
+  }
+]
