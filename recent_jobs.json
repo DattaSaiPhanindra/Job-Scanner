@@ -1,1 +1,90 @@
-[]
+[
+  {
+    "id": "gh_8302815",
+    "title": "Staff Backend Engineer",
+    "company_slug": "coupang",
+    "company": "Coupang",
+    "location": "Mountain View, USA",
+    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8302815",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-14T00:15:50-05:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  },
+  {
+    "id": "gh_8468824",
+    "title": "Backend Engineer - Marketing Automation (m,f,x)",
+    "company_slug": "hellofresh",
+    "company": "Hellofresh",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://careers.hellofresh.com/global/en/job/8468824?gh_jid=8468824",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-14T03:19:12-05:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  },
+  {
+    "id": "gh_8982346002",
+    "title": "Software Engineer, Risk - Accident Reporting",
+    "company_slug": "lyft",
+    "company": "Lyft",
+    "location": "Toronto, Canada",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-14T03:55:18-05:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  },
+  {
+    "id": "gh_8484371",
+    "title": "Staff Software Engineer, Apple",
+    "company_slug": "okta",
+    "company": "Okta",
+    "location": "Bengaluru",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484371",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-14T05:36:49-05:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  },
+  {
+    "id": "gh_8484344",
+    "title": "Staff Software Engineer, Backend",
+    "company_slug": "okta",
+    "company": "Okta",
+    "location": "Bengaluru",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484344",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-14T05:27:48-05:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  },
+  {
+    "id": "gh_8484346",
+    "title": "Staff Software Engineer, Windows",
+    "company_slug": "okta",
+    "company": "Okta",
+    "location": "Bengaluru",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-14T05:15:30-05:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  },
+  {
+    "id": "gh_8883161002",
+    "title": "Senior Platform Engineer",
+    "company_slug": "vonage",
+    "company": "Vonage",
+    "location": "Work from Home - Spain",
+    "url": "https://job-boards.greenhouse.io/vonage/jobs/8883161002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-14T05:42:48-05:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  },
+  {
+    "id": "lv_f5814086-20bc-44e6-bf26-92dcddfbc4a2",
+    "title": "Software Engineer (.NET) - 11763 (Hyderabad)",
+    "company_slug": "coupa",
+    "company": "Coupa",
+    "location": "Hyderabad, India",
+    "url": "https://jobs.lever.co/coupa/f5814086-20bc-44e6-bf26-92dcddfbc4a2",
+    "ats": "Lever",
+    "posted_at": "2026-07-30T08:28:17.904000+00:00",
+    "detected_at": "2026-12-14T10:46:31.174365+00:00"
+  }
+]
