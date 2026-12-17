@@ -1,13 +1,35 @@
 [
   {
-    "id": "gh_8485993",
-    "title": "Sr. Software Engineer (Messaging Provisioning)",
-    "company_slug": "bandwidth",
-    "company": "Bandwidth",
-    "location": "Romania - Ia\u0219i, Ia\u0219i",
-    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8485993",
+    "id": "gh_8988355002",
+    "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+    "company_slug": "gitlab",
+    "company": "Gitlab",
+    "location": "Remote, Poland; Remote, United Kingdom",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-17T00:05:35-05:00",
-    "detected_at": "2026-12-17T08:51:13.115650+00:00"
+    "posted_at": "2026-12-17T06:48:45-05:00",
+    "detected_at": "2026-12-17T15:30:18.071025+00:00"
+  },
+  {
+    "id": "gh_5511172008",
+    "title": "Senior Game Software Engineer \u2014 MONOPOLY GO!",
+    "company_slug": "scopely",
+    "company": "Scopely",
+    "location": "US - United States",
+    "url": "https://job-boards.greenhouse.io/scopely/jobs/5511172008?gh_jid=5511172008",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-17T09:05:00-05:00",
+    "detected_at": "2026-12-17T15:30:18.071025+00:00"
+  },
+  {
+    "id": "gh_5318468007",
+    "title": "Sr. Staff Site Reliability Engineer (SRE / Dev-Python)",
+    "company_slug": "zscaler",
+    "company": "Zscaler",
+    "location": "Bangalore, IND",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5318468007",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-17T05:26:16-05:00",
+    "detected_at": "2026-12-17T15:30:18.071025+00:00"
   }
 ]
