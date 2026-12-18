@@ -1,24 +1,57 @@
 [
   {
-    "id": "gh_8500057",
-    "title": "Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
-    "company_slug": "coupang",
-    "company": "Coupang",
-    "location": "Seoul, South Korea",
-    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500057",
+    "id": "gh_8495452",
+    "title": "Software Engineer, Application Security",
+    "company_slug": "cloudflare",
+    "company": "Cloudflare",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-18T03:16:38-05:00",
-    "detected_at": "2026-12-18T08:35:26.348683+00:00"
+    "posted_at": "2026-12-18T10:09:43-05:00",
+    "detected_at": "2026-12-18T15:16:23.148070+00:00"
   },
   {
-    "id": "gh_8500265",
-    "title": "Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
-    "company_slug": "coupang",
-    "company": "Coupang",
-    "location": "Seoul, South Korea",
-    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500265",
+    "id": "gh_8973357002",
+    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+    "company_slug": "gitlab",
+    "company": "Gitlab",
+    "location": "Remote, Canada; Remote, United States",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-18T03:24:20-05:00",
-    "detected_at": "2026-12-18T08:35:26.348683+00:00"
+    "posted_at": "2026-12-18T07:10:01-05:00",
+    "detected_at": "2026-12-18T15:16:23.148070+00:00"
+  },
+  {
+    "id": "gh_8980011002",
+    "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+    "company_slug": "gitlab",
+    "company": "Gitlab",
+    "location": "Remote, Canada; Remote, United States",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-18T09:14:33-05:00",
+    "detected_at": "2026-12-18T15:16:23.148070+00:00"
+  },
+  {
+    "id": "gh_8499496",
+    "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
+    "company_slug": "okta",
+    "company": "Okta",
+    "location": "Arkansas Remote; Louisiana Remote; Oklahoma Remote; Texas Remote; US Remote West Coast",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-18T10:11:19-05:00",
+    "detected_at": "2026-12-18T15:16:23.148070+00:00"
+  },
+  {
+    "id": "ab_c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+    "title": "Solutions Engineer, Ads Solutions",
+    "company_slug": "openai",
+    "company": "Openai",
+    "location": "Dublin, Ireland",
+    "url": "https://jobs.ashbyhq.com/openai/c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+    "ats": "Ashby",
+    "posted_at": "2026-12-18T13:56:42.710+00:00",
+    "detected_at": "2026-12-18T15:16:23.148070+00:00"
   }
 ]
