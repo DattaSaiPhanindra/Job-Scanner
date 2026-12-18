@@ -1,101 +1,24 @@
 [
   {
-    "id": "gh_5329101007",
-    "title": "Senior Software Engineer, Tasking",
-    "company_slug": "andurilindustries",
-    "company": "Andurilindustries",
-    "location": "Seattle, Washington, United States",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329101007?gh_jid=5329101007",
+    "id": "gh_8500057",
+    "title": "Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+    "company_slug": "coupang",
+    "company": "Coupang",
+    "location": "Seoul, South Korea",
+    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500057",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-17T18:38:56-05:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
+    "posted_at": "2026-12-18T03:16:38-05:00",
+    "detected_at": "2026-12-18T08:35:26.348683+00:00"
   },
   {
-    "id": "gh_8486016",
-    "title": "Senior Software Engineer, Atlas Clusters",
-    "company_slug": "mongodb",
-    "company": "Mongodb",
-    "location": "New York City; San Francisco",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8486016",
+    "id": "gh_8500265",
+    "title": "Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+    "company_slug": "coupang",
+    "company": "Coupang",
+    "location": "Seoul, South Korea",
+    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500265",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-17T20:05:21-05:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
-  },
-  {
-    "id": "ab_35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-    "title": "Software Engineer, Product Infrastructure \u2014 Performance and Scalability",
-    "company_slug": "cohere",
-    "company": "Cohere",
-    "location": "Canada",
-    "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-    "ats": "Ashby",
-    "posted_at": "2026-12-18T02:22:52.632+00:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
-  },
-  {
-    "id": "ab_4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-    "title": "Software Engineer, Product Infrastructure \u2014 Cloud Platform",
-    "company_slug": "cohere",
-    "company": "Cohere",
-    "location": "Canada",
-    "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-    "ats": "Ashby",
-    "posted_at": "2026-12-18T02:17:27.822+00:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
-  },
-  {
-    "id": "ab_c0643e5b-41e0-468d-bec9-62f93eae841c",
-    "title": "Software Engineer, Product Infrastructure \u2014 Reliability & Observability",
-    "company_slug": "cohere",
-    "company": "Cohere",
-    "location": "Toronto",
-    "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
-    "ats": "Ashby",
-    "posted_at": "2026-12-18T02:19:10.407+00:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
-  },
-  {
-    "id": "ab_60632beb-2b6d-4c21-a7aa-2905c6b42fc0",
-    "title": "Lead, Platform Engineer",
-    "company_slug": "modal",
-    "company": "Modal",
-    "location": "New York",
-    "url": "https://jobs.ashbyhq.com/modal/60632beb-2b6d-4c21-a7aa-2905c6b42fc0",
-    "ats": "Ashby",
-    "posted_at": "2026-12-18T01:06:28.011+00:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
-  },
-  {
-    "id": "ab_ee38846e-d933-4711-a406-892c3872833e",
-    "title": "Principal Full Stack Software Engineer, ChatSRE",
-    "company_slug": "openai",
-    "company": "Openai",
-    "location": "Mountain View",
-    "url": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
-    "ats": "Ashby",
-    "posted_at": "2026-12-18T00:27:09.590+00:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
-  },
-  {
-    "id": "ab_e9a498f6-957c-4a46-921f-da7353baeef1",
-    "title": "Principal Applied AI Engineer, ChatSRE",
-    "company_slug": "openai",
-    "company": "Openai",
-    "location": "Mountain View",
-    "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
-    "ats": "Ashby",
-    "posted_at": "2026-12-18T00:26:54.446+00:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
-  },
-  {
-    "id": "ab_bf959f6d-6542-45ca-9aee-44d51832b37a",
-    "title": "Principal Software Engineer, ChatSRE",
-    "company_slug": "openai",
-    "company": "Openai",
-    "location": "Mountain View",
-    "url": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a",
-    "ats": "Ashby",
-    "posted_at": "2026-12-18T00:26:11.821+00:00",
-    "detected_at": "2026-12-18T02:26:30.638052+00:00"
+    "posted_at": "2026-12-18T03:24:20-05:00",
+    "detected_at": "2026-12-18T08:35:26.348683+00:00"
   }
 ]
