@@ -1,57 +1,79 @@
 [
   {
-    "id": "gh_8234910003",
-    "title": "Software Engineer I",
-    "company_slug": "affirm",
-    "company": "Affirm",
-    "location": "Remote Canada",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-22T05:52:55-05:00",
-    "detected_at": "2026-12-22T11:23:15.754106+00:00"
-  },
-  {
-    "id": "gh_5334186007",
-    "title": "Staff Software Engineer, Strategic Defense",
+    "id": "gh_5334658007",
+    "title": "Senior Robotics Software Engineer, Payloads",
     "company_slug": "andurilindustries",
     "company": "Andurilindustries",
-    "location": "Irvine, California, United States",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334186007?gh_jid=5334186007",
+    "location": "Costa Mesa, California, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334658007?gh_jid=5334658007",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-21T23:13:34-05:00",
-    "detected_at": "2026-12-22T11:23:15.754106+00:00"
+    "posted_at": "2026-12-22T11:56:23-05:00",
+    "detected_at": "2026-12-22T18:04:59.992013+00:00"
   },
   {
-    "id": "gh_8326871",
-    "title": "Senior Software Engineer",
-    "company_slug": "mongodb",
-    "company": "Mongodb",
-    "location": "Cork, Ireland; Dublin, Ireland",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8326871",
+    "id": "gh_8509053",
+    "title": "Senior Software Engineer, Native Mobile",
+    "company_slug": "coinbase",
+    "company": "Coinbase",
+    "location": "Remote - Brazil",
+    "url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-22T05:32:40-05:00",
-    "detected_at": "2026-12-22T11:23:15.754106+00:00"
+    "posted_at": "2026-12-22T11:06:45-05:00",
+    "detected_at": "2026-12-22T18:04:59.992013+00:00"
   },
   {
-    "id": "gh_8306658",
-    "title": "Software Engineer 3",
-    "company_slug": "mongodb",
-    "company": "Mongodb",
-    "location": "Dublin, Ireland",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8306658",
+    "id": "gh_8996166002",
+    "title": "Sr. Staff Certification Platform Engineer",
+    "company_slug": "databricks",
+    "company": "Databricks",
+    "location": "United States",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-22T05:52:21-05:00",
-    "detected_at": "2026-12-22T11:23:15.754106+00:00"
+    "posted_at": "2026-12-22T11:28:46-05:00",
+    "detected_at": "2026-12-22T18:04:59.992013+00:00"
   },
   {
-    "id": "lv_c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-    "title": "Software Engineer, Developer Experience - India",
-    "company_slug": "jumpcloud",
-    "company": "Jumpcloud",
-    "location": "Bangalore, India - Remote",
-    "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-    "ats": "Lever",
-    "posted_at": "2026-12-17T05:34:26.775000+00:00",
-    "detected_at": "2026-12-22T11:23:15.754106+00:00"
+    "id": "gh_8996924002",
+    "title": "Backend Engineer (m/f/d)",
+    "company_slug": "lyft",
+    "company": "Lyft",
+    "location": "Hamburg, Germany",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8996924002?gh_jid=8996924002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-22T11:25:36-05:00",
+    "detected_at": "2026-12-22T18:04:59.992013+00:00"
+  },
+  {
+    "id": "gh_8996937002",
+    "title": "Backend Engineer (m/f/d)",
+    "company_slug": "lyft",
+    "company": "Lyft",
+    "location": "Barcelona, Spain",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8996937002?gh_jid=8996937002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-22T11:26:43-05:00",
+    "detected_at": "2026-12-22T18:04:59.992013+00:00"
+  },
+  {
+    "id": "gh_4738153006",
+    "title": "Applied AI Engineer",
+    "company_slug": "yugabyte",
+    "company": "Yugabyte",
+    "location": "Sunnyvale, CA",
+    "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4738153006",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-22T12:38:41-05:00",
+    "detected_at": "2026-12-22T18:04:59.992013+00:00"
+  },
+  {
+    "id": "ab_92fb3d8c-202a-47d0-9f69-0329766b159b",
+    "title": "Commercial Account Executive - Sweden",
+    "company_slug": "clickhouse",
+    "company": "Clickhouse",
+    "location": "Sweden",
+    "url": "https://jobs.ashbyhq.com/clickhouse/92fb3d8c-202a-47d0-9f69-0329766b159b",
+    "ats": "Ashby",
+    "posted_at": "2026-12-22T15:22:41.282+00:00",
+    "detected_at": "2026-12-22T18:04:59.992013+00:00"
   }
 ]
