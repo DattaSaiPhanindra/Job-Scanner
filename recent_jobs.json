@@ -1,112 +1,57 @@
 [
   {
-    "id": "gh_8456893",
-    "title": "Principal Software Engineer",
-    "company_slug": "cloudflare",
-    "company": "Cloudflare",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8456893?gh_jid=8456893",
+    "id": "gh_8234910003",
+    "title": "Software Engineer I",
+    "company_slug": "affirm",
+    "company": "Affirm",
+    "location": "Remote Canada",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-21T18:59:34-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
+    "posted_at": "2026-12-22T05:52:55-05:00",
+    "detected_at": "2026-12-22T11:23:15.754106+00:00"
   },
   {
-    "id": "gh_8476153",
+    "id": "gh_5334186007",
+    "title": "Staff Software Engineer, Strategic Defense",
+    "company_slug": "andurilindustries",
+    "company": "Andurilindustries",
+    "location": "Irvine, California, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334186007?gh_jid=5334186007",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-21T23:13:34-05:00",
+    "detected_at": "2026-12-22T11:23:15.754106+00:00"
+  },
+  {
+    "id": "gh_8326871",
     "title": "Senior Software Engineer",
-    "company_slug": "cloudflare",
-    "company": "Cloudflare",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8476153?gh_jid=8476153",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-21T19:00:23-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
-  },
-  {
-    "id": "gh_8508296",
-    "title": "Senior Threat Intelligence Platform Engineer",
-    "company_slug": "coinbase",
-    "company": "Coinbase",
-    "location": "Remote - USA",
-    "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-21T19:02:38-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
-  },
-  {
-    "id": "gh_8431398",
-    "title": "Director, Site Reliability Engineering",
     "company_slug": "mongodb",
     "company": "Mongodb",
-    "location": "New York",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8431398",
+    "location": "Cork, Ireland; Dublin, Ireland",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8326871",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-21T20:39:57-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
+    "posted_at": "2026-12-22T05:32:40-05:00",
+    "detected_at": "2026-12-22T11:23:15.754106+00:00"
   },
   {
-    "id": "gh_8507436",
-    "title": "Principal Software Engineer, Cloud Infrastructure",
-    "company_slug": "squarespace",
-    "company": "Squarespace",
-    "location": "New York City",
-    "url": "http://www.squarespace.com/about/careers?gh_jid=8507436",
+    "id": "gh_8306658",
+    "title": "Software Engineer 3",
+    "company_slug": "mongodb",
+    "company": "Mongodb",
+    "location": "Dublin, Ireland",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8306658",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-21T20:43:53-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
+    "posted_at": "2026-12-22T05:52:21-05:00",
+    "detected_at": "2026-12-22T11:23:15.754106+00:00"
   },
   {
-    "id": "gh_8507419",
-    "title": "Senior Software Engineer, Compute",
-    "company_slug": "squarespace",
-    "company": "Squarespace",
-    "location": "Aveiro",
-    "url": "http://www.squarespace.com/about/careers?gh_jid=8507419",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-21T20:38:30-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
-  },
-  {
-    "id": "gh_8507394",
-    "title": "Senior Software Engineer, Compute",
-    "company_slug": "squarespace",
-    "company": "Squarespace",
-    "location": "Dublin",
-    "url": "http://www.squarespace.com/about/careers?gh_jid=8507394",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-21T20:38:28-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
-  },
-  {
-    "id": "gh_8501956",
-    "title": "Senior Software Engineer, Traffic",
-    "company_slug": "squarespace",
-    "company": "Squarespace",
-    "location": "New York City",
-    "url": "http://www.squarespace.com/about/careers?gh_jid=8501956",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-21T20:32:01-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
-  },
-  {
-    "id": "gh_8507626",
-    "title": "Staff Product Manager & Software Engineer, Infrastructure Efficiency",
-    "company_slug": "squarespace",
-    "company": "Squarespace",
-    "location": "New York City; Remote, United States",
-    "url": "http://www.squarespace.com/about/careers?gh_jid=8507626",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-21T21:23:55-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
-  },
-  {
-    "id": "gh_8504748",
-    "title": "Software Engineer, Motion Control",
-    "company_slug": "waymo",
-    "company": "Waymo",
-    "location": "Mountain View, CA, USA",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8504748",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-21T18:59:36-05:00",
-    "detected_at": "2026-12-22T04:00:33.530962+00:00"
+    "id": "lv_c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+    "title": "Software Engineer, Developer Experience - India",
+    "company_slug": "jumpcloud",
+    "company": "Jumpcloud",
+    "location": "Bangalore, India - Remote",
+    "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+    "ats": "Lever",
+    "posted_at": "2026-12-17T05:34:26.775000+00:00",
+    "detected_at": "2026-12-22T11:23:15.754106+00:00"
   }
 ]
