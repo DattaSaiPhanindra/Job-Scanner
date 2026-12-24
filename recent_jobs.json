@@ -1,24 +1,35 @@
 [
   {
-    "id": "gh_8407883002",
-    "title": "Sr. Technical Solutions Engineer",
-    "company_slug": "databricks",
-    "company": "Databricks",
-    "location": "Tokyo, Japan",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002",
+    "id": "gh_8395672",
+    "title": "Software Engineer II, Backend",
+    "company_slug": "toast",
+    "company": "Toast",
+    "location": "Remote - Canada",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8395672",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-24T00:48:44-05:00",
-    "detected_at": "2026-12-24T08:16:47.938755+00:00"
+    "posted_at": "2026-12-24T10:23:00-05:00",
+    "detected_at": "2026-12-24T15:44:26.196602+00:00"
   },
   {
-    "id": "ab_d8a8c75c-0456-440c-982e-3061133ad7f3",
-    "title": "Senior Software Engineer, Database Reliability ",
-    "company_slug": "langchain",
-    "company": "Langchain",
-    "location": "Remote - Europe",
-    "url": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3",
+    "id": "lv_fcc01381-def4-4d4c-9bcc-b4091f73e547",
+    "title": "Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)",
+    "company_slug": "coupa",
+    "company": "Coupa",
+    "location": "San Francisco Bay Area, United States",
+    "url": "https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547",
+    "ats": "Lever",
+    "posted_at": "2026-12-22T15:06:23.664000+00:00",
+    "detected_at": "2026-12-24T15:44:26.196602+00:00"
+  },
+  {
+    "id": "ab_896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+    "title": "Software Engineer Intern - Warsaw Security",
+    "company_slug": "snowflake",
+    "company": "Snowflake",
+    "location": "PL-Warsaw-Lixa C",
+    "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
     "ats": "Ashby",
-    "posted_at": "2026-12-24T06:16:59.425+00:00",
-    "detected_at": "2026-12-24T08:16:47.938755+00:00"
+    "posted_at": "2026-12-24T10:18:34.767+00:00",
+    "detected_at": "2026-12-24T15:44:26.196602+00:00"
   }
 ]
