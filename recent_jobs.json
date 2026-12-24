@@ -1,35 +1,13 @@
 [
   {
-    "id": "gh_8395672",
-    "title": "Software Engineer II, Backend",
-    "company_slug": "toast",
-    "company": "Toast",
-    "location": "Remote - Canada",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8395672",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-24T10:23:00-05:00",
-    "detected_at": "2026-12-24T15:44:26.196602+00:00"
-  },
-  {
-    "id": "lv_fcc01381-def4-4d4c-9bcc-b4091f73e547",
-    "title": "Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)",
-    "company_slug": "coupa",
-    "company": "Coupa",
-    "location": "San Francisco Bay Area, United States",
-    "url": "https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547",
-    "ats": "Lever",
-    "posted_at": "2026-12-22T15:06:23.664000+00:00",
-    "detected_at": "2026-12-24T15:44:26.196602+00:00"
-  },
-  {
-    "id": "ab_896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
-    "title": "Software Engineer Intern - Warsaw Security",
-    "company_slug": "snowflake",
-    "company": "Snowflake",
-    "location": "PL-Warsaw-Lixa C",
-    "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+    "id": "ab_6986213a-a2c4-4fc4-9679-6c444d37dce3",
+    "title": "Senior Software Engineer, North Foundation",
+    "company_slug": "cohere",
+    "company": "Cohere",
+    "location": "Berlin",
+    "url": "https://jobs.ashbyhq.com/cohere/6986213a-a2c4-4fc4-9679-6c444d37dce3",
     "ats": "Ashby",
-    "posted_at": "2026-12-24T10:18:34.767+00:00",
-    "detected_at": "2026-12-24T15:44:26.196602+00:00"
+    "posted_at": "2026-12-24T19:54:24.299+00:00",
+    "detected_at": "2026-12-24T20:53:00.675449+00:00"
   }
 ]
