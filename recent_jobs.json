@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "gh_8407883002",
+    "title": "Sr. Technical Solutions Engineer",
+    "company_slug": "databricks",
+    "company": "Databricks",
+    "location": "Tokyo, Japan",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-24T00:48:44-05:00",
+    "detected_at": "2026-12-24T08:16:47.938755+00:00"
+  },
+  {
+    "id": "ab_d8a8c75c-0456-440c-982e-3061133ad7f3",
+    "title": "Senior Software Engineer, Database Reliability ",
+    "company_slug": "langchain",
+    "company": "Langchain",
+    "location": "Remote - Europe",
+    "url": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3",
+    "ats": "Ashby",
+    "posted_at": "2026-12-24T06:16:59.425+00:00",
+    "detected_at": "2026-12-24T08:16:47.938755+00:00"
+  }
+]
