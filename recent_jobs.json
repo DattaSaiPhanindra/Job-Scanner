@@ -1,68 +1,13 @@
 [
   {
-    "id": "gh_5338885007",
-    "title": "Production Software Engineer, Radar Systems",
-    "company_slug": "andurilindustries",
-    "company": "Andurilindustries",
-    "location": "Fort Collins, Colorado, United States",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-28T15:19:56-05:00",
-    "detected_at": "2026-12-28T20:51:47.366040+00:00"
-  },
-  {
-    "id": "gh_5338886007",
-    "title": "Senior Production Software Engineer, Radar Systems",
-    "company_slug": "andurilindustries",
-    "company": "Andurilindustries",
-    "location": "Fort Collins, Colorado, United States",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338886007?gh_jid=5338886007",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-28T15:21:19-05:00",
-    "detected_at": "2026-12-28T20:51:47.366040+00:00"
-  },
-  {
-    "id": "gh_8497227",
-    "title": "[Opportunistic Hire] Staff Software Engineer",
-    "company_slug": "coupang",
-    "company": "Coupang",
-    "location": "Mountain View, USA; Seattle, USA",
-    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497227",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-28T14:58:47-05:00",
-    "detected_at": "2026-12-28T20:51:47.366040+00:00"
-  },
-  {
-    "id": "gh_8500133",
-    "title": "Staff Software Engineer",
-    "company_slug": "coupang",
-    "company": "Coupang",
-    "location": "Mountain View, USA; Seattle, USA",
-    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500133",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-28T14:52:29-05:00",
-    "detected_at": "2026-12-28T20:51:47.366040+00:00"
-  },
-  {
-    "id": "gh_8358109",
-    "title": "Software Engineer 3, Enterprise Advanced",
-    "company_slug": "mongodb",
-    "company": "Mongodb",
-    "location": "Gurugram",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8358109",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-28T10:53:50-05:00",
-    "detected_at": "2026-12-28T20:51:47.366040+00:00"
-  },
-  {
-    "id": "gh_5324366007",
-    "title": "Principal Software Engineer \u2013 Platform Intelligence",
-    "company_slug": "zscaler",
-    "company": "Zscaler",
-    "location": "Santa Clara, California, USA",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324366007",
-    "ats": "Greenhouse",
-    "posted_at": "2026-12-28T13:54:41-05:00",
-    "detected_at": "2026-12-28T20:51:47.366040+00:00"
+    "id": "ab_c324f19f-67d6-43ca-97ba-4a76a98a809a",
+    "title": "Sr. Software Engineer - Console Core API",
+    "company_slug": "clickhouse",
+    "company": "Clickhouse",
+    "location": "United States",
+    "url": "https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a",
+    "ats": "Ashby",
+    "posted_at": "2026-12-28T21:20:53.258+00:00",
+    "detected_at": "2026-12-29T03:19:49.107742+00:00"
   }
 ]
