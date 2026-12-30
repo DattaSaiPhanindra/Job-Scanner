@@ -1,24 +1,46 @@
 [
   {
-    "id": "gh_8243505",
-    "title": "Senior Staff Software Engineer, Money Group",
-    "company_slug": "gusto",
-    "company": "Gusto",
-    "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
-    "url": "https://job-boards.greenhouse.io/gusto/jobs/8243505",
+    "id": "gh_5323616007",
+    "title": "Senior Software Engineer, Radar",
+    "company_slug": "andurilindustries",
+    "company": "Andurilindustries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323616007?gh_jid=5323616007",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-29T11:45:39-05:00",
-    "detected_at": "2026-12-29T18:55:59.879508+00:00"
+    "posted_at": "2026-12-29T16:02:40-05:00",
+    "detected_at": "2026-12-30T00:01:42.183900+00:00"
   },
   {
-    "id": "gh_8042572",
-    "title": "Senior Software Engineer, Data Infrastructure",
-    "company_slug": "roblox",
-    "company": "Roblox",
-    "location": "San Mateo, CA, United States",
-    "url": "https://careers.roblox.com/jobs/8042572?gh_jid=8042572",
+    "id": "gh_7172905",
+    "title": "Senior Full Stack Product Software Engineer",
+    "company_slug": "dropbox",
+    "company": "Dropbox",
+    "location": "Remote - Mexico",
+    "url": "https://jobs.dropbox.com/listing/7172905?gh_jid=7172905",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-29T12:43:53-05:00",
-    "detected_at": "2026-12-29T18:55:59.879508+00:00"
+    "posted_at": "2026-12-29T15:32:46-05:00",
+    "detected_at": "2026-12-30T00:01:42.183900+00:00"
+  },
+  {
+    "id": "gh_5239544007",
+    "title": "Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)",
+    "company_slug": "zscaler",
+    "company": "Zscaler",
+    "location": "Santa Clara, California, USA",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239544007",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-29T16:32:21-05:00",
+    "detected_at": "2026-12-30T00:01:42.183900+00:00"
+  },
+  {
+    "id": "ab_b7476308-64cd-4415-be84-a5cfab26b288",
+    "title": "Sr Solutions Engineer - Toronto",
+    "company_slug": "amplitude",
+    "company": "Amplitude",
+    "location": "Toronto",
+    "url": "https://jobs.ashbyhq.com/amplitude/b7476308-64cd-4415-be84-a5cfab26b288",
+    "ats": "Ashby",
+    "posted_at": "2026-12-29T20:47:41.667+00:00",
+    "detected_at": "2026-12-30T00:01:42.183900+00:00"
   }
 ]
