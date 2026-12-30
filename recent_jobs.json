@@ -1,46 +1,79 @@
 [
   {
-    "id": "gh_5323616007",
-    "title": "Senior Software Engineer, Radar",
+    "id": "gh_5340368007",
+    "title": "Field Software Engineer",
     "company_slug": "andurilindustries",
     "company": "Andurilindustries",
     "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323616007?gh_jid=5323616007",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-29T16:02:40-05:00",
-    "detected_at": "2026-12-30T00:01:42.183900+00:00"
+    "posted_at": "2026-12-29T19:14:30-05:00",
+    "detected_at": "2026-12-30T06:01:24.012068+00:00"
   },
   {
-    "id": "gh_7172905",
-    "title": "Senior Full Stack Product Software Engineer",
-    "company_slug": "dropbox",
-    "company": "Dropbox",
-    "location": "Remote - Mexico",
-    "url": "https://jobs.dropbox.com/listing/7172905?gh_jid=7172905",
+    "id": "gh_5340366007",
+    "title": "Senior Embedded Software Engineer",
+    "company_slug": "andurilindustries",
+    "company": "Andurilindustries",
+    "location": "Fort Collins, Colorado, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340366007?gh_jid=5340366007",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-29T15:32:46-05:00",
-    "detected_at": "2026-12-30T00:01:42.183900+00:00"
+    "posted_at": "2026-12-29T19:12:55-05:00",
+    "detected_at": "2026-12-30T06:01:24.012068+00:00"
   },
   {
-    "id": "gh_5239544007",
-    "title": "Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)",
-    "company_slug": "zscaler",
-    "company": "Zscaler",
-    "location": "Santa Clara, California, USA",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239544007",
+    "id": "gh_5340400007",
+    "title": "Staff Software Engineer",
+    "company_slug": "andurilindustries",
+    "company": "Andurilindustries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340400007?gh_jid=5340400007",
     "ats": "Greenhouse",
-    "posted_at": "2026-12-29T16:32:21-05:00",
-    "detected_at": "2026-12-30T00:01:42.183900+00:00"
+    "posted_at": "2026-12-29T19:42:07-05:00",
+    "detected_at": "2026-12-30T06:01:24.012068+00:00"
   },
   {
-    "id": "ab_b7476308-64cd-4415-be84-a5cfab26b288",
-    "title": "Sr Solutions Engineer - Toronto",
-    "company_slug": "amplitude",
-    "company": "Amplitude",
-    "location": "Toronto",
-    "url": "https://jobs.ashbyhq.com/amplitude/b7476308-64cd-4415-be84-a5cfab26b288",
-    "ats": "Ashby",
-    "posted_at": "2026-12-29T20:47:41.667+00:00",
-    "detected_at": "2026-12-30T00:01:42.183900+00:00"
+    "id": "gh_5340401007",
+    "title": "Staff Software Engineer, Radar",
+    "company_slug": "andurilindustries",
+    "company": "Andurilindustries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340401007?gh_jid=5340401007",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-29T19:43:33-05:00",
+    "detected_at": "2026-12-30T06:01:24.012068+00:00"
+  },
+  {
+    "id": "gh_9003091002",
+    "title": "Software Engineer",
+    "company_slug": "lyft",
+    "company": "Lyft",
+    "location": "San Francisco, CA",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-29T19:16:23-05:00",
+    "detected_at": "2026-12-30T06:01:24.012068+00:00"
+  },
+  {
+    "id": "gh_9003112002",
+    "title": "Software Engineer",
+    "company_slug": "lyft",
+    "company": "Lyft",
+    "location": "New York, NY",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-29T19:48:07-05:00",
+    "detected_at": "2026-12-30T06:01:24.012068+00:00"
+  },
+  {
+    "id": "gh_9003104002",
+    "title": "Software Engineer",
+    "company_slug": "lyft",
+    "company": "Lyft",
+    "location": "San Francisco, CA",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002",
+    "ats": "Greenhouse",
+    "posted_at": "2026-12-29T19:36:09-05:00",
+    "detected_at": "2026-12-30T06:01:24.012068+00:00"
   }
 ]
